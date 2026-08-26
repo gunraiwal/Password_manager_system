@@ -35,36 +35,6 @@ Password-Manager/
 └── README.md
 ```
 
-## ⚙️ How to Run
-
-### 1. Install Python
-
-Make sure Python 3 is installed on your computer.
-
-Check your Python installation:
-
-```bash
-python --version
-```
-
-### 2. Clone the Repository
-
-```bash
-git clone <your-github-repository-url>
-```
-
-### 3. Open the Project Folder
-
-```bash
-cd Password-Manager
-```
-
-### 4. Run the Program
-
-```bash
-python Password_manager_program.py
-```
-
 ## 💻 How It Works
 
 The program provides options for managing account credentials.
